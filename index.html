@@ -1,183 +1,879 @@
 
 <!DOCTYPE html>
-<html lang="en-US">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Luis Antonio Burgos Rojas | Cloud Engineering Portfolio">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luis Antonio Burgos Rojas — Cloud Engineering Portfolio. Projects in AWS infrastructure, security and automation.">
+  <meta name="theme-color" content="#0d0e13">
 
-    <title>Luis Antonio Burgos | Cloud Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <title>Luis Antonio Burgos Rojas | Cloud Engineering</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 
-<body id="top">
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
 
-    <!-- Navegación -->
-    <header class="site-header">
-        <div class="header-content">
-            <a class="brand" href="#top">Luis Antonio Burgos Rojas</a>
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="site-name" href="#home">
+        Luis Antonio Burgos Rojas
+      </a>
 
-            <nav aria-label="Main navigation">
-                <ul class="nav-links">
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#about" data-nav="about">About Me</a>
+        <a href="#skills" data-nav="skills">Technical Focus</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <a
+        class="header-contact"
+        href="https://github.com/luisantonioburgos9751"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub ↗
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================
+         HOME PAGE
+         ========================= -->
+
+    <div id="home-page" class="page">
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-layout">
+
+          <div class="hero-copy">
+            <p class="eyebrow">ASPIRING CLOUD ENGINEER</p>
+
+            <h1>
+              Building in the cloud.
+              <br>
+              <span>Learning through real projects.</span>
+            </h1>
+
+            <p class="hero-description">
+              I'm Luis, an aspiring Cloud Engineer.
+              I document how I learn, design, test and improve
+              cloud infrastructure through practical projects.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#selected-work" class="button button-light">
+                Explore Projects
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="https://github.com/luisantonioburgos9751"
+                class="subtle-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- 3D CLOUD ARCHITECTURE ART -->
+          <div class="hero-art">
+            <div class="hero-art-inner">
+              <svg
+                class="hero-svg"
+                viewBox="0 0 600 470"
+                role="img"
+                aria-label="Isometric illustration of a browser, CloudFront and a private S3 origin"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="hero-top" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#a9a0c3"/>
+                    <stop offset=".5" stop-color="#665e79"/>
+                    <stop offset="1" stop-color="#2a293b"/>
+                  </linearGradient>
+
+                  <linearGradient id="hero-left" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#514960"/>
+                    <stop offset="1" stop-color="#1c1b2b"/>
+                  </linearGradient>
+
+                  <radialGradient id="hero-glow">
+                    <stop offset="0" stop-color="#9c80d8" stop-opacity=".3"/>
+                    <stop offset="1" stop-color="#9c80d8" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+
+                <ellipse
+                  cx="302" cy="230" rx="255" ry="205"
+                  fill="url(#hero-glow)"
+                />
+
+                <!-- BASE PLATFORM -->
+                <path
+                  d="M58 301L297 177L541 302L305 427Z"
+                  fill="#191a25"
+                  stroke="#645c78"
+                />
+                <path
+                  d="M58 301V321L305 445V427Z"
+                  fill="#11121d"
+                  stroke="#4d485e"
+                />
+                <path
+                  d="M305 427V445L541 322V302Z"
+                  fill="#11121a"
+                  stroke="#4d485e"
+                />
+
+                <!-- PLATFORM DETAILS -->
+                <path
+                  d="M95 304L297 194L509 301L304 410Z"
+                  fill="none"
+                  stroke="#9886b2"
+                  opacity=".32"
+                />
+
+                <path
+                  d="
+                    M126 324L337 211
+                    M184 353L394 240
+                    M243 381L449 270
+                    M124 267L374 387
+                    M178 236L431 364
+                    M230 212L474 338
+                  "
+                  fill="none"
+                  stroke="#aaa0c1"
+                  stroke-opacity=".14"
+                />
+
+                <!-- CLOUDFRONT -->
+                <g class="hero-float">
+                  <path
+                    d="M205 235L302 184L402 236L304 289Z"
+                    fill="url(#hero-top)"
+                    stroke="#cbbbe6"
+                  />
+
+                  <path
+                    d="M205 235V284L304 336V289Z"
+                    fill="url(#hero-left)"
+                    stroke="#8f84a8"
+                  />
+
+                  <path
+                    d="M304 289V336L402 284V236Z"
+                    fill="#252435"
+                    stroke="#8f84a8"
+                  />
+
+                  <path
+                    d="M229 237L301 201L378 238L304 276Z"
+                    fill="none"
+                    stroke="#e2d8fa"
+                    stroke-opacity=".78"
+                  />
+
+                  <path
+                    d="M271 238L302 221L335 237L305 255Z"
+                    fill="none"
+                    stroke="#e2d8fa"
+                  />
+
+                  <path
+                    d="M304 200V275M229 238H378"
+                    stroke="#eee6ff"
+                    stroke-opacity=".3"
+                  />
+
+                  <circle cx="304" cy="238" r="7" fill="#cfc2f0"/>
+
+                  <text
+                    x="305" y="357"
+                    text-anchor="middle"
+                    fill="#c7bfd9"
+                    font-size="12"
+                  >
+                    CloudFront
+                  </text>
+                </g>
+
+                <!-- BROWSER -->
+                <g>
+                  <path
+                    d="M108 302L169 270L230 302L169 335Z"
+                    fill="#656079"
+                    stroke="#a89cbd"
+                  />
+
+                  <path
+                    d="M108 302V327L169 359V335Z"
+                    fill="#343044"
+                    stroke="#847a9b"
+                  />
+
+                  <path
+                    d="M169 335V359L230 328V302Z"
+                    fill="#242331"
+                    stroke="#847a9b"
+                  />
+
+                  <rect
+                    x="152" y="286"
+                    width="35" height="25"
+                    rx="2"
+                    fill="none"
+                    stroke="#eee5fc"
+                    stroke-width="1.5"
+                  />
+
+                  <text
+                    x="169" y="382"
+                    text-anchor="middle"
+                    fill="#c2bacc"
+                    font-size="12"
+                  >
+                    Browser
+                  </text>
+                </g>
+
+                <!-- PRIVATE S3 -->
+                <g>
+                  <path
+                    d="M391 305L457 271L520 304L455 337Z"
+                    fill="#656079"
+                    stroke="#a89cbd"
+                  />
+
+                  <path
+                    d="M391 305V330L455 361V337Z"
+                    fill="#343044"
+                    stroke="#847a9b"
+                  />
+
+                  <path
+                    d="M455 337V361L520 331V304Z"
+                    fill="#242331"
+                    stroke="#847a9b"
+                  />
+
+                  <path
+                    d="M431 300L456 287L482 302L456 316Z"
+                    fill="none"
+                    stroke="#eee5fc"
+                    stroke-width="1.5"
+                  />
+
+                  <text
+                    x="457" y="382"
+                    text-anchor="middle"
+                    fill="#c2bacc"
+                    font-size="12"
+                  >
+                    Private S3
+                  </text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
         </div>
-    </header>
+      </section>
 
-    <main>
+      <!-- SELECTED WORK -->
+      <section class="selected section-padding" id="selected-work">
+        <div class="container">
 
-        <!-- Presentación -->
-        <section class="hero">
-            <div class="hero-content">
-                <p class="hero-label">ASPIRING CLOUD ENGINEER</p>
+          <div class="section-intro">
+            <p class="section-kicker">Selected Work</p>
 
-                <h1>
-                    Building in the cloud.
-                    Learning through real projects.
-                </h1>
+            <h2 class="display-title">
+              The work behind
+              <br>
+              <span>the website.</span>
+            </h2>
 
-                <p class="hero-description">
-                    I'm Luis, an aspiring Cloud Engineer.
-                    I document how I learn, design, test and improve
-                    cloud infrastructure through practical projects.
-                </p>
+            <p class="section-summary">
+              Practical projects in cloud infrastructure,
+              security and automation. Explore what I built,
+              how it works and the decisions behind it.
+            </p>
+          </div>
 
-                <div class="hero-actions">
-                    <a class="hero-button" href="#projects">
-                        Explore Projects
-                    </a>
+          <article class="featured-project">
 
-                    <a class="hero-link"
-                       href="https://github.com/luisantonioburgos9751"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        GitHub ↗
-                    </a>
-                </div>
-            </div>
-        </section>
+            <div class="featured-copy">
+              <p class="project-category">Cloud Engineering</p>
 
-        <!-- Proyectos -->
-        <section class="section-container" id="projects">
-            <div class="section-heading">
-                <h2>Selected Work</h2>
-                <span>01 / PROJECTS</span>
-            </div>
+              <h3>Personal Cloud Portfolio</h3>
 
-            <article class="project">
-                <p class="project-status">
-                    01 / CLOUD ENGINEERING — IN DEVELOPMENT
-                </p>
+              <p>
+                Building a personal website designed to run on AWS,
+                with secure access, reliable availability,
+                controlled costs and repeatable deployments —
+                without managing servers.
+              </p>
 
-                <h3>Personal Cloud Portfolio</h3>
+              <p class="project-meta">
+                Amazon S3 · CloudFront · OAC · Terraform
+              </p>
 
-                <p class="project-description">
-                    Building a personal website designed to run on AWS,
-                    with secure access, reliable availability, controlled
-                    costs and repeatable deployments — without managing servers.
-                </p>
-
-                <ul class="project-technologies">
-                    <li>HTML / CSS</li>
-                    <li>Git / GitHub</li>
-                    <li>AWS — Planned</li>
-                </ul>
-
-                <a class="text-link"
-                   href="https://github.com/luisantonioburgos9751/personal-cloud-portfolio"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View repository ↗
+              <div class="feature-actions">
+                <a href="#case-study" class="button button-light">
+                  Read case study ↗
                 </a>
-            </article>
-        </section>
 
-        <!-- Sobre mí -->
-        <section class="section-container" id="about">
-            <div class="section-heading">
-                <h2>About Me</h2>
-                <span>02 / ABOUT</span>
-            </div>
-
-            <div class="about-content">
-                <p>
-                    I'm Luis, an aspiring Cloud Engineer interested
-                    in cloud infrastructure, security and automation.
-                </p>
-
-                <p>
-                    I believe the best way to learn technology is by
-                    building real solutions, understanding how they work
-                    and documenting the process.
-                </p>
-
-                <p>
-                    This portfolio is where I share my projects,
-                    technical decisions, challenges and progress.
-                </p>
-            </div>
-        </section>
-
-        <!-- Habilidades -->
-        <section class="section-container" id="skills">
-            <div class="section-heading">
-                <h2>Technical Focus</h2>
-                <span>03 / SKILLS</span>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-group">
-                    <h3>Building With</h3>
-                    <p>HTML, CSS, Git and GitHub</p>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Currently Learning</h3>
-                    <p>AWS fundamentals, Amazon S3, CloudFront and cloud security</p>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Next Steps</h3>
-                    <p>Terraform, CI/CD and infrastructure automation</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contacto -->
-        <section class="section-container" id="contact">
-            <div class="section-heading">
-                <h2>Let's Connect</h2>
-                <span>04 / CONTACT</span>
-            </div>
-
-            <div class="contact-content">
-                <p>
-                    Interested in my projects or technical journey?
-                    Feel free to explore my work and connect with me on GitHub.
-                </p>
-
-                <a class="text-link"
-                   href="https://github.com/luisantonioburgos9751"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit my GitHub ↗
+                <a
+                  class="subtle-link"
+                  href="https://github.com/luisantonioburgos9751/personal-cloud-portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Source code ↗
                 </a>
+              </div>
             </div>
-        </section>
 
-    </main>
+            <div class="feature-visual">
+              <div class="feature-visual-head">
+                Website delivery
+              </div>
 
-    <!-- Pie de página -->
-    <footer class="site-footer">
-        <div class="footer-content">
-            <p>© 2026 Luis Antonio Burgos Rojas</p>
-            <a href="#top">Back to top ↑</a>
+              <div class="feature-flow">
+                <div class="feature-node">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <rect x="5" y="7" width="30" height="23" rx="2"/>
+                    <path d="M5 13h30M14 35h12M20 30v5"/>
+                  </svg>
+                  Browser
+                </div>
+
+                <span class="feature-connector"></span>
+
+                <div class="feature-node">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="15"/>
+                    <ellipse cx="20" cy="20" rx="7" ry="15"/>
+                    <path d="M5 20h30"/>
+                  </svg>
+                  CloudFront
+                </div>
+
+                <span class="feature-connector"></span>
+
+                <div class="feature-node">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <path d="M8 13L20 7l12 6v18l-12 6-12-6zM8 13l12 7 12-7M20 20v17"/>
+                  </svg>
+                  Private S3
+                </div>
+              </div>
+
+              <p class="feature-foot">
+                HTTPS delivery · Private origin with OAC
+              </p>
+            </div>
+          </article>
+
+          <div class="all-projects-row">
+            <a href="#projects">View all projects ↗</a>
+          </div>
+
         </div>
-    </footer>
+      </section>
+
+      <!-- ABOUT ME -->
+      <section class="about section-padding" id="about">
+        <div class="container about-layout">
+
+          <div class="about-title-col">
+            <h2 class="display-title">About Me.</h2>
+          </div>
+
+          <div class="about-copy">
+            <p class="about-lead">
+              I'm Luis, an aspiring Cloud Engineer interested in
+              <span>
+                cloud infrastructure, security and automation.
+              </span>
+            </p>
+
+            <p>
+              I believe the best way to learn technology
+              is by building real solutions,
+              understanding how they work
+              and documenting the process.
+            </p>
+
+            <p>
+              This portfolio is where I share my projects,
+              technical decisions, challenges and progress.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TECHNICAL FOCUS -->
+      <section class="focus section-padding" id="skills">
+        <div class="container">
+
+          <h2 class="display-title">Technical Focus.</h2>
+
+          <div class="focus-grid">
+            <div>
+              <h3>Building With</h3>
+              <p>HTML, CSS, Git and GitHub</p>
+            </div>
+
+            <div>
+              <h3>Currently Learning</h3>
+              <p>
+                AWS fundamentals, Amazon S3,
+                CloudFront and cloud security
+              </p>
+            </div>
+
+            <div>
+              <h3>Next Steps</h3>
+              <p>
+                Terraform, CI/CD and infrastructure automation
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact section-padding" id="contact">
+        <div class="container contact-layout">
+
+          <h2 class="display-title">Let's Connect.</h2>
+
+          <div class="contact-copy">
+            <p>
+              Interested in my projects or technical journey?
+              Feel free to explore my work and connect with
+              me on GitHub.
+            </p>
+
+            <a
+              class="button button-light"
+              href="https://github.com/luisantonioburgos9751"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit my GitHub ↗
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =========================
+         PROJECTS PAGE
+         ========================= -->
+
+    <div id="projects-page" class="page" hidden>
+
+      <section class="section-padding">
+        <div class="container">
+
+          <div class="projects-header">
+            <p class="section-kicker">Projects</p>
+
+            <h1 class="display-title">
+              Projects &amp;
+              <br>
+              <span>Case Studies.</span>
+            </h1>
+
+            <p class="section-summary">
+              My technical projects, how they were implemented,
+              and the engineering decisions behind them.
+            </p>
+          </div>
+
+          <div class="catalog">
+
+            <a href="#case-study" class="catalog-item">
+              <div>
+                <h2>Personal Cloud Portfolio</h2>
+                <p>
+                  Amazon S3 · CloudFront · OAC ·
+                  Terraform · GitHub Actions
+                </p>
+              </div>
+
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <p class="catalog-note">
+              More projects will be added as they're
+              completed and documented.
+            </p>
+
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =========================
+         CASE STUDY PAGE
+         ========================= -->
+
+    <div id="case-page" class="page" hidden>
+
+      <div class="container">
+
+        <nav class="case-breadcrumb" aria-label="Breadcrumb">
+          <a href="#projects">Projects</a>
+          <span>/</span>
+          <span>Personal Cloud Portfolio</span>
+        </nav>
+
+        <section class="case-header">
+          <p class="section-kicker">
+            Cloud Engineering · Case Study
+          </p>
+
+          <h1 class="display-title">
+            Personal Cloud
+            <br>
+            <span>Portfolio.</span>
+          </h1>
+
+          <p class="section-summary">
+            A personal website distributed through CloudFront,
+            with a private S3 origin, Origin Access Control
+            and Terraform-managed infrastructure.
+          </p>
+
+          <div class="case-links">
+            <a
+              href="https://d3e94t96gv66gp.cloudfront.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit website ↗
+            </a>
+
+            <a
+              href="https://github.com/luisantonioburgos9751/personal-cloud-portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View repository ↗
+            </a>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- THE CHALLENGE -->
+      <section class="case-section">
+        <div class="container case-two-col">
+
+          <h2>The challenge</h2>
+
+          <div class="case-copy">
+            <p>
+              Publish and maintain a technical portfolio securely,
+              with HTTPS delivery, repeatable updates,
+              controlled costs and no web server to manage.
+            </p>
+
+            <p>
+              Visitors should reach the website through CloudFront
+              without gaining direct public access to its S3 objects.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- LIVE ARCHITECTURE -->
+      <section class="case-section">
+        <div class="container">
+
+          <div class="arch-intro">
+            <h2 class="display-title">
+              Live Architecture.
+            </h2>
+
+            <p>
+              Follow the path each request takes through
+              the infrastructure. This is an interactive explanation,
+              not real-time AWS traffic monitoring.
+            </p>
+          </div>
+
+          <div class="arch-frame">
+
+            <div class="arch-canvas">
+
+              <div class="arch-network">
+
+                <!-- BROWSER -->
+                <div class="arch-node active" data-arch="browser">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <rect x="5" y="7" width="30" height="23" rx="3"/>
+                    <path d="M5 13h30M14 35h12M20 30v5"/>
+                  </svg>
+
+                  <strong>Browser</strong>
+                  <small>Visitor</small>
+                </div>
+
+                <div
+                  class="arch-edge active"
+                  data-edge="first"
+                  aria-hidden="true"
+                ></div>
+
+                <!-- CLOUDFRONT -->
+                <div class="arch-node active" data-arch="cloudfront">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <circle cx="20" cy="20" r="15"/>
+                    <ellipse cx="20" cy="20" rx="7" ry="15"/>
+                    <path d="M5 20h30"/>
+                  </svg>
+
+                  <strong>CloudFront</strong>
+                  <small>HTTPS / CDN</small>
+                </div>
+
+                <div
+                  class="arch-edge"
+                  data-edge="second"
+                  aria-hidden="true"
+                ></div>
+
+                <!-- S3 -->
+                <div class="arch-node" data-arch="s3">
+                  <svg viewBox="0 0 40 40" aria-hidden="true">
+                    <path d="M8 13L20 7l12 6v18l-12 6-12-6zM8 13l12 7 12-7M20 20v17"/>
+                  </svg>
+
+                  <strong>Amazon S3</strong>
+                  <small>Private origin</small>
+                </div>
+
+              </div>
+
+              <div class="arch-oac">
+                <span>Origin Access Control (OAC)</span>
+                <small>Protected S3 origin</small>
+              </div>
+
+              <div class="arch-caption">
+                <span>
+                  Browser → CloudFront → S3
+                </span>
+
+                <span>
+                  Terraform and CI/CD operate separately
+                </span>
+              </div>
+
+            </div>
+
+            <!-- INTERACTIVE CONTROLS -->
+            <div class="arch-controller">
+
+              <div class="arch-toolbar">
+                <span id="arch-count">Step 1 of 5</span>
+
+                <div class="arch-buttons">
+                  <button id="arch-back" aria-label="Previous step">
+                    ←
+                  </button>
+
+                  <button id="arch-next" aria-label="Next step">
+                    →
+                  </button>
+
+                  <button id="arch-play" class="arch-play">
+                    Play sequence
+                  </button>
+                </div>
+              </div>
+
+              <div class="arch-progress">
+                <button data-step="0" aria-current="step" aria-label="Step 1"></button>
+                <button data-step="1" aria-label="Step 2"></button>
+                <button data-step="2" aria-label="Step 3"></button>
+                <button data-step="3" aria-label="Step 4"></button>
+                <button data-step="4" aria-label="Step 5"></button>
+              </div>
+
+              <h3 id="arch-step-title">
+                The visitor requests the website
+              </h3>
+
+              <p id="arch-step-description">
+                The browser connects to the portfolio's
+                CloudFront URL using HTTPS.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- IMPLEMENTATION -->
+      <section class="case-section">
+        <div class="container case-two-col">
+
+          <h2>Implementation</h2>
+
+          <div class="case-copy implementation-list">
+
+            <div>
+              <h3>Private origin</h3>
+              <p>
+                Amazon S3 stores the website files.
+                Public access is blocked, and Origin Access
+                Control signs authorized CloudFront requests.
+              </p>
+            </div>
+
+            <div>
+              <h3>Infrastructure as Code</h3>
+              <p>
+                Existing AWS resources were imported into Terraform.
+                State is stored remotely in a separate S3 bucket.
+              </p>
+            </div>
+
+            <div>
+              <h3>Validation</h3>
+              <p>
+                GitHub Actions validates HTML and CSS.
+                The workflow does not automatically deploy
+                the website to AWS.
+              </p>
+            </div>
+
+            <div>
+              <h3>Deployment</h3>
+              <p>
+                PowerShell and AWS CLI publish the website files
+                to S3 and request CloudFront cache invalidation.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ENGINEERING DECISIONS -->
+      <section class="case-section">
+        <div class="container case-two-col">
+
+          <h2>Engineering decisions</h2>
+
+          <div class="case-copy decisions">
+
+            <div>
+              <h3>Why static hosting?</h3>
+              <p>
+                The website does not require a continuously
+                running application server. Managed services
+                simplify infrastructure operations.
+              </p>
+            </div>
+
+            <div>
+              <h3>Why protect the S3 origin?</h3>
+              <p>
+                CloudFront is the public entry point,
+                while the S3 bucket remains inaccessible
+                to anonymous direct requests.
+              </p>
+            </div>
+
+            <div>
+              <h3>Why separate validation and deployment?</h3>
+              <p>
+                Automated code checks run during development,
+                while publication is initiated explicitly
+                from an authenticated local environment.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- RESULTS -->
+      <section class="case-section">
+        <div class="container case-two-col">
+
+          <h2>Verification &amp; results</h2>
+
+          <div class="case-copy">
+            <p>
+              The website has been published through Amazon
+              CloudFront using a protected S3 origin.
+            </p>
+
+            <p>
+              The implementation includes repeatable deployment
+              commands, Terraform-managed infrastructure and
+              automated HTML/CSS validation.
+            </p>
+
+            <p>
+              Operating costs, latency and availability
+              measurements will be documented once verified.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="case-back container">
+        <a href="#projects">
+          ← Back to Projects &amp; Case Studies
+        </a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Luis Antonio Burgos Rojas</span>
+
+      <a
+        href="https://github.com/luisantonioburgos9751"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub ↗
+      </a>
+    </div>
+  </footer>
 
 </body>
 </html>

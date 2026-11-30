@@ -23,6 +23,9 @@ jobs:
       run: |
            test -s index.html
            test -s styles.css
+           test -s app.js
+    - name: Validate JavaScript syntax
+      run: node --check app.js
       
     - name: Lint HTML
       run: npx --yes htmlhint@1.9.2 index.html
