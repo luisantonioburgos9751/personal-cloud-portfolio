@@ -8,6 +8,10 @@ if (-not (Test-Path (Join-Path $projectRoot "styles.css") -PathType Leaf)) {
     throw "ERROR: No se encontro styles.css"
 }
 
+if (-not(Test-Path (Join-Path $projectRoot "app.js") -PathType Leaf)) {
+    throw "ERROR: No se encontro app.js"
+}
+
 $awsProfile = "personal-cloud-portfolio"
 aws sts get-caller-identity --profile $awsProfile | Out-Null
 
@@ -32,9 +36,19 @@ if ($LASTEXITCODE -ne 0) {
     throw "ERROR: Fallo la subida de styles.css"
 }
 
+$jsPath = Join-Path $projectRoot "app.js"
+
+aws s3 cp $jsPath "s3://$webBucket/app.js" `
+    --content-type "application/javascript" `
+    --profile $awsProfile
+
+if ($LASTEXITCODE -ne 0) {
+    throw "ERROR: Fallo la subida de app.js"
+}
+
 $distributionId = "E2MNF1NIR58MVI"
 
-aws cloudfront create-invalidation --distribution-id $distributionId --paths "/" "/index.html" "/styles.css" --profile $awsProfile --query "Invalidation.{Id:Id,Status:Status}" --output table
+aws cloudfront create-invalidation --distribution-id $distributionId --paths "/" "/index.html" "/styles.css" "/app.js" --profile $awsProfile --query "Invalidation.{Id:Id,Status:Status}" --output table
 if ($LASTEXITCODE -ne 0) {
     throw "ERROR: Fallo la invalidacion de CloudFront"
 }
