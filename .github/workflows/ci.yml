@@ -24,6 +24,7 @@ jobs:
            test -s index.html
            test -s styles.css
            test -s app.js
+           test -s assets/Luis_Antonio_Burgos_Rojas_CV.pdf
     - name: Validate JavaScript syntax
       run: node --check app.js
       

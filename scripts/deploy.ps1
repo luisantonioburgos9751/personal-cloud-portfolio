@@ -12,6 +12,12 @@ if (-not(Test-Path (Join-Path $projectRoot "app.js") -PathType Leaf)) {
     throw "ERROR: No se encontro app.js"
 }
 
+$cvPath = Join-Path $projectRoot "assets\Luis_Antonio_Burgos_Rojas_CV.pdf"
+
+if (-not (Test-Path $cvPath -PathType Leaf)) {
+    throw "ERROR: No se encontro el PDF del CV"
+}
+
 $awsProfile = "personal-cloud-portfolio"
 aws sts get-caller-identity --profile $awsProfile | Out-Null
 
@@ -46,9 +52,19 @@ if ($LASTEXITCODE -ne 0) {
     throw "ERROR: Fallo la subida de app.js"
 }
 
+aws s3 cp $cvPath "s3://$webBucket/assets/Luis_Antonio_Burgos_Rojas_CV.pdf" `
+    --content-type "application/pdf"
+    --content-disposition 'attachment; filename="Luis_Antonio_Burgos_Rojas_CV.pdf"' `
+    --profile $awsProfile
+
+if ($LASTEXITCODE -ne 0) {
+    throw "ERROR: Fallo la subida del CV"
+}
+
+Write-Host "CV: Publicacion correcta"
 $distributionId = "E2MNF1NIR58MVI"
 
-aws cloudfront create-invalidation --distribution-id $distributionId --paths "/" "/index.html" "/styles.css" "/app.js" --profile $awsProfile --query "Invalidation.{Id:Id,Status:Status}" --output table
+aws cloudfront create-invalidation --distribution-id $distributionId --paths "/" "/index.html" "/styles.css" "/app.js" "/assets/Luis_Antonio_Burgos_Rojas_CV.pdf" --profile $awsProfile --query "Invalidation.{Id:Id,Status:Status}" --output table
 if ($LASTEXITCODE -ne 0) {
     throw "ERROR: Fallo la invalidacion de CloudFront"
 }
