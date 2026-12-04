@@ -220,6 +220,62 @@
     });
   }
 
+
+  // Global scroll reveal animation.
+  // Only runs when motion is allowed.
+
+  if (
+    !reduceMotion &&
+    'IntersectionObserver' in window
+  ) {
+    const revealSelectors = [
+      '.section-intro',
+      '.project-spotlight',
+      '.about-title-col',
+      '.about-copy p',
+      '.focus-grid > div',
+      '.contact-layout',
+      '.projects-header',
+      '.catalog-item',
+      '.case-header',
+      '.arch-intro',
+      '.arch-frame',
+      '.case-section .case-two-col'
+    ];
+
+    const elements = document.querySelectorAll(
+      revealSelectors.join(', ')
+    );
+
+    elements.forEach(element => {
+      element.classList.add('reveal-item');
+    });
+
+    
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          entry.target.classList.toggle(
+            'is-visible',
+            entry.isIntersecting
+          );
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: '0px 0px -10% 0px'
+      }
+    );
+
+    elements.forEach(element => {
+      observer.observe(element);
+    });
+
+    document.documentElement.classList.add(
+      'has-reveal'
+    );
+  }
+
   window.addEventListener('hashchange', route);
 
   route();
