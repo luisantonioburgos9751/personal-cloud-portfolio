@@ -26,27 +26,24 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#home" data-nav="home">Home</a>
         <a href="#projects" data-nav="projects">Projects</a>
-        <a href="#about" data-nav="about">About Me</a>
-        <a href="#skills" data-nav="skills">Technical Focus</a>
-        <a href="#contact" data-nav="contact">Contact</a>
       </nav>
 
       <a
         class="header-contact"
-        href="https://github.com/luisantonioburgos9751"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GitHub ↗
+        href="assets/Luis_Antonio_Burgos_Rojas_CV.pdf"
+        download="Luis_Antonio_Burgos_Rojas_CV.pdf"
+        type="application/pdf"
+        >
+        Download CV
       </a>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- =========================
+    <!-- 
          HOME PAGE
-         ========================= -->
+          -->
 
     <div id="home-page" class="page">
 
@@ -72,7 +69,6 @@
             <div class="hero-actions">
               <a href="#selected-work" class="button button-light">
                 Explore Projects
-                <span aria-hidden="true">↗</span>
               </a>
 
               <a
@@ -81,7 +77,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                GitHub ↗
+                GitHub 
               </a>
             </div>
           </div>
@@ -291,6 +287,7 @@
         </div>
       </section>
 
+      
       <!-- SELECTED WORK -->
       <section class="selected section-padding" id="selected-work">
         <div class="container">
@@ -301,97 +298,43 @@
             <h2 class="display-title">
               The work behind
               <br>
-              <span>the website.</span>
+              <span>the projects.</span>
             </h2>
 
             <p class="section-summary">
               Practical projects in cloud infrastructure,
-              security and automation. Explore what I built,
-              how it works and the decisions behind it.
+              security and automation. Explore how each
+              project was built and the decisions behind it.
             </p>
           </div>
 
-          <article class="featured-project">
+          <a class="project-spotlight" href="#projects">
 
-            <div class="featured-copy">
+            <div class="spotlight-content">
               <p class="project-category">Cloud Engineering</p>
 
               <h3>Personal Cloud Portfolio</h3>
 
-              <p>
-                Building a personal website designed to run on AWS,
-                with secure access, reliable availability,
-                controlled costs and repeatable deployments —
-                without managing servers.
+              <p class="spotlight-description">
+                Secure static hosting with Amazon S3,
+                CloudFront, Origin Access Control and Terraform.
               </p>
 
-              <p class="project-meta">
+              <p class="spotlight-technologies">
                 Amazon S3 · CloudFront · OAC · Terraform
               </p>
-
-              <div class="feature-actions">
-                <a href="#case-study" class="button button-light">
-                  Read case study ↗
-                </a>
-
-                <a
-                  class="subtle-link"
-                  href="https://github.com/luisantonioburgos9751/personal-cloud-portfolio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Source code ↗
-                </a>
-              </div>
             </div>
 
-            <div class="feature-visual">
-              <div class="feature-visual-head">
-                Website delivery
-              </div>
+            <span class="spotlight-action">
+              View projects
+            </span>
 
-              <div class="feature-flow">
-                <div class="feature-node">
-                  <svg viewBox="0 0 40 40" aria-hidden="true">
-                    <rect x="5" y="7" width="30" height="23" rx="2"/>
-                    <path d="M5 13h30M14 35h12M20 30v5"/>
-                  </svg>
-                  Browser
-                </div>
-
-                <span class="feature-connector"></span>
-
-                <div class="feature-node">
-                  <svg viewBox="0 0 40 40" aria-hidden="true">
-                    <circle cx="20" cy="20" r="15"/>
-                    <ellipse cx="20" cy="20" rx="7" ry="15"/>
-                    <path d="M5 20h30"/>
-                  </svg>
-                  CloudFront
-                </div>
-
-                <span class="feature-connector"></span>
-
-                <div class="feature-node">
-                  <svg viewBox="0 0 40 40" aria-hidden="true">
-                    <path d="M8 13L20 7l12 6v18l-12 6-12-6zM8 13l12 7 12-7M20 20v17"/>
-                  </svg>
-                  Private S3
-                </div>
-              </div>
-
-              <p class="feature-foot">
-                HTTPS delivery · Private origin with OAC
-              </p>
-            </div>
-          </article>
-
-          <div class="all-projects-row">
-            <a href="#projects">View all projects ↗</a>
-          </div>
+          </a>
 
         </div>
       </section>
+
+
 
       <!-- ABOUT ME -->
       <section class="about section-padding" id="about">
@@ -399,6 +342,72 @@
 
           <div class="about-title-col">
             <h2 class="display-title">About Me.</h2>
+
+            <div class="about-line-art" aria-hidden="true">
+              <svg
+                viewBox="0 0 460 350"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+              >
+                <g
+                  stroke="#9995a5"
+                  stroke-width="1"
+                  stroke-linejoin="round"
+                >
+                  <!-- Upper infrastructure layer -->
+                  <path d="M65 117L225 32L392 117L230 204Z"/>
+                  <path d="M65 117V135L230 223V204"/>
+                  <path d="M230 204V223L392 135V117"/>
+
+                  <!-- Middle layer -->
+                  <path
+                    d="M65 163L230 251L392 163"
+                    stroke-opacity=".7"
+                  />
+                  <path
+                    d="M65 163V181L230 270V251"
+                    stroke-opacity=".7"
+                  />
+                  <path
+                    d="M230 251V270L392 181V163"
+                    stroke-opacity=".7"
+                  />
+
+                  <!-- Lower layer -->
+                  <path
+                    d="M65 208L230 296L392 208"
+                    stroke-opacity=".4"
+                  />
+                  <path
+                    d="M65 208V226L230 315V296"
+                    stroke-opacity=".4"
+                  />
+                  <path
+                    d="M230 296V315L392 226V208"
+                    stroke-opacity=".4"
+                  />
+
+                  <!-- Internal structure -->
+                  <path
+                    d="M160 117L225 82L293 118L230 152Z"
+                    stroke-opacity=".45"
+                  />
+
+                  <path
+                    d="M225 82V42"
+                    stroke-dasharray="2 7"
+                    stroke-opacity=".35"
+                  />
+                </g>
+
+                <circle
+                  cx="226"
+                  cy="117"
+                  r="4"
+                  fill="#b6a8d0"
+                />
+              </svg>
+            </div>
           </div>
 
           <div class="about-copy">
@@ -425,36 +434,165 @@
         </div>
       </section>
 
-      <!-- TECHNICAL FOCUS -->
-      <section class="focus section-padding" id="skills">
-        <div class="container">
+ 
+<!-- TECHNICAL FOCUS -->
+<section class="focus section-padding" id="skills">
+  <div class="container">
 
-          <h2 class="display-title">Technical Focus.</h2>
+    <header class="focus-heading">
+      <h2 class="display-title">Technical Focus.</h2>
+      <p class="focus-description">
+        Technologies and tools I use to build, secure
+        and maintain practical cloud projects.
+      </p>
+    </header>
 
-          <div class="focus-grid">
-            <div>
-              <h3>Building With</h3>
-              <p>HTML, CSS, Git and GitHub</p>
+    <div class="focus-sections">
+
+      <!-- CLOUD INFRASTRUCTURE -->
+      <article class="focus-feature">
+        <div class="focus-copy">
+          <h3>Cloud<br>Infrastructure</h3>
+
+          <p>
+            Static hosting with a protected origin,
+            secure delivery and infrastructure managed
+            as code.
+          </p>
+
+          <p class="focus-technologies">
+            Amazon S3 · CloudFront · OAC · Terraform
+          </p>
+        </div>
+
+        <div class="infrastructure-inspector">
+          <div class="inspector-header">
+            <span>Infrastructure / Configuration</span>
+            <span>Terraform</span>
+          </div>
+
+          <div class="inspector-body">
+            <p class="inspector-label">WEBSITE ORIGIN</p>
+            <h4>Private by design.</h4>
+
+            <div class="inspector-row">
+              <span>Public S3 access</span>
+              <strong>Blocked</strong>
             </div>
 
-            <div>
-              <h3>Currently Learning</h3>
-              <p>
-                AWS fundamentals, Amazon S3,
-                CloudFront and cloud security
-              </p>
+            <div class="inspector-row">
+              <span>Origin access</span>
+              <strong>CloudFront OAC</strong>
             </div>
 
+            <div class="inspector-row">
+              <span>Request signing</span>
+              <strong>SigV4 · Always</strong>
+            </div>
+
+            <div class="inspector-row">
+              <span>Viewer protocol</span>
+              <strong>Redirect to HTTPS</strong>
+            </div>
+          </div>
+
+          <div class="inspector-footer">
+            infrastructure/cloudfront.tf
+          </div>
+        </div>
+      </article>
+
+      <!-- SOFTWARE DEVELOPMENT -->
+      <article class="focus-feature focus-feature-reverse">
+        <div class="focus-copy">
+          <h3>Software<br>Development</h3>
+
+          <p>
+            Building interfaces and interactive behavior
+            with lightweight web technologies and
+            version control.
+          </p>
+
+          <p class="focus-technologies">
+            HTML · CSS · JavaScript · Git · GitHub
+          </p>
+        </div>
+
+        <div class="focus-code">
+          <div class="code-file">
+            personal-cloud-portfolio / app.js
+          </div>
+
+          <pre><code>const home = document.querySelector(
+  '#home-page'
+);
+
+const projects = document.querySelector(
+  '#projects-page'
+);
+
+const pages = {
+  home,
+  projects,
+  case: caseStudy
+};</code></pre>
+        </div>
+      </article>
+
+      <!-- DELIVERY & AUTOMATION -->
+      <article class="focus-feature">
+        <div class="focus-copy">
+          <h3>Delivery &amp;<br>Automation</h3>
+
+          <p>
+            Separating automated code checks from
+            controlled deployments to AWS.
+          </p>
+
+          <p class="focus-technologies">
+            GitHub Actions · PowerShell · AWS CLI
+          </p>
+        </div>
+
+        <div class="focus-timeline">
+          <div class="timeline-step">
+            <div class="timeline-marker"></div>
             <div>
-              <h3>Next Steps</h3>
+              <h4>Validate code</h4>
               <p>
-                Terraform, CI/CD and infrastructure automation
+                GitHub Actions checks HTML, CSS
+                and JavaScript syntax.
               </p>
             </div>
           </div>
 
+          <div class="timeline-step">
+            <div class="timeline-marker"></div>
+            <div>
+              <h4>Publish files</h4>
+              <p>
+                PowerShell and AWS CLI upload
+                website files to Amazon S3.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-marker"></div>
+            <div>
+              <h4>Refresh delivery</h4>
+              <p>
+                CloudFront cache invalidation
+                refreshes the published content.
+              </p>
+            </div>
+          </div>
         </div>
-      </section>
+      </article>
+
+    </div>
+  </div>
+</section>
 
       <!-- CONTACT -->
       <section class="contact section-padding" id="contact">
@@ -475,7 +613,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Visit my GitHub ↗
+              Visit my GitHub 
             </a>
           </div>
 
@@ -484,9 +622,9 @@
 
     </div>
 
-    <!-- =========================
+    <!-- 
          PROJECTS PAGE
-         ========================= -->
+          -->
 
     <div id="projects-page" class="page" hidden>
 
@@ -518,8 +656,6 @@
                   Terraform · GitHub Actions
                 </p>
               </div>
-
-              <span aria-hidden="true">↗</span>
             </a>
 
             <p class="catalog-note">
@@ -534,9 +670,9 @@
 
     </div>
 
-    <!-- =========================
+    <!-- 
          CASE STUDY PAGE
-         ========================= -->
+          -->
 
     <div id="case-page" class="page" hidden>
 
@@ -550,7 +686,7 @@
 
         <section class="case-header">
           <p class="section-kicker">
-            Cloud Engineering · Case Study
+            Cloud Engineering  Case Study
           </p>
 
           <h1 class="display-title">
@@ -571,7 +707,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Visit website ↗
+              Visit website 
             </a>
 
             <a
@@ -579,7 +715,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              View repository ↗
+              View repository 
             </a>
           </div>
         </section>
@@ -853,7 +989,7 @@
 
       <div class="case-back container">
         <a href="#projects">
-          ← Back to Projects &amp; Case Studies
+          Back to Projects &amp; Case Studies
         </a>
       </div>
 
@@ -870,7 +1006,7 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        GitHub ↗
+        GitHub 
       </a>
     </div>
   </footer>
