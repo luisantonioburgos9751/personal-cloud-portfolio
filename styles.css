@@ -519,30 +519,321 @@ button {
   border-bottom: 1px solid var(--border);
 }
 
-.focus-grid {
+.focus-heading {
+  margin-bottom: 76px;
+}
+
+.focus-description {
+  max-width: 510px;
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Main section layout */
+
+.focus-sections {
+  display: flex;
+  flex-direction: column;
+}
+
+.focus-feature {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
-  margin-top: 76px;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 60px;
+  align-items: center;
+  min-width: 0;
+  padding: 85px 0;
+  border-top: 1px solid var(--line);
 }
 
-.focus-grid > div {
-  border-top: 1px solid #524a5c;
-  padding-top: 24px;
+.focus-feature-reverse {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
 }
 
-.focus-grid h3 {
-  font-size: 17px;
-  font-weight: 580;
-  margin: 0 0 13px;
+.focus-feature-reverse .focus-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.focus-feature-reverse .focus-code {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.focus-copy h3 {
+  margin: 0 0 24px;
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 550;
+  letter-spacing: -.055em;
+  line-height: 1.1;
+}
+
+.focus-copy > p {
+  max-width: 370px;
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.focus-copy .focus-technologies {
+  color: #cbc6d5;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   CLOUD INFRASTRUCTURE INSPECTOR
+   ========================================= */
+
+.infrastructure-inspector {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #353540;
+  border-radius: 8px;
+  background:
+    radial-gradient(
+      ellipse at 85% 5%,
+      #27263366,
+      transparent 70%
+    ),
+    #111217;
+}
+
+.inspector-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 23px;
+  border-bottom: 1px solid #30313a;
+  color: #9999a7;
+  font-size: 11px;
+}
+
+.inspector-body {
+  padding: 34px 30px 27px;
+}
+
+.inspector-label {
+  margin: 0 0 10px;
+  color: #9692a5;
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+.inspector-body h4 {
+  margin: 0 0 32px;
+  color: var(--text);
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 550;
+  letter-spacing: -.045em;
+  line-height: 1.15;
+}
+
+.inspector-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 0;
+  border-top: 1px solid #30303a;
+}
+
+.inspector-row span {
+  color: #9696a5;
+  font-size: 12px;
+}
+
+.inspector-row strong {
+  color: #e2dee9;
+  font-size: 12px;
+  font-weight: 520;
+  text-align: right;
+}
+
+.inspector-row:first-of-type strong {
+  color: #c4b2ee;
+}
+
+.inspector-footer {
+  padding: 15px 23px;
+  border-top: 1px solid #30313a;
+  background: #0d0e12;
+  color: #83818e;
+  font-family: Consolas, monospace;
+  font-size: 11px;
+}
+
+/* =========================================
+   SOFTWARE DEVELOPMENT
+   ========================================= */
+
+.focus-code {
+  min-width: 0;
+  padding: 13px 0 15px 25px;
+  border-left: 1px solid #55505d;
+}
+
+.code-file {
+  margin-bottom: 25px;
+  color: #9894a3;
+  font-size: 11px;
+}
+
+.focus-code pre {
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  color: #c5c1cc;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+  line-height: 2;
+  tab-size: 2;
+}
+
+.focus-code code {
+  font-family: inherit;
+}
+
+/* =========================================
+   DELIVERY & AUTOMATION
+   ========================================= */
+
+.focus-timeline {
+  max-width: 460px;
+  margin-inline: auto;
+  padding: 18px 0;
+}
+
+.timeline-step {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 22px;
+  min-height: 112px;
+}
+
+.timeline-marker {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-marker::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  margin-top: 8px;
+  border: 1px solid #b8a9cf;
+  transform: rotate(45deg);
+}
+
+.timeline-marker::after {
+  content: "";
+  width: 1px;
+  flex: 1;
+  margin: 13px 0 3px;
+  background: #4d4759;
+}
+
+.timeline-step:last-child .timeline-marker::after {
+  display: none;
+}
+
+.timeline-step h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 560;
   letter-spacing: -.02em;
 }
 
-.focus-grid p {
-  font-size: 14px;
-  color: #aaa7b5;
-  line-height: 1.8;
+.timeline-step p {
+  max-width: 390px;
   margin: 0;
+  color: #a09bab;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (width <= 900px) {
+  .focus-feature,
+  .focus-feature-reverse {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 65px 0;
+  }
+
+  .focus-feature-reverse .focus-copy,
+  .focus-feature-reverse .focus-code {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .focus-timeline {
+    margin-inline: 0;
+  }
+}
+
+@media (width <= 620px) {
+  .focus-heading {
+    margin-bottom: 45px;
+  }
+
+  .focus-description {
+    font-size: 14px;
+  }
+
+  .focus-feature,
+  .focus-feature-reverse {
+    gap: 29px;
+    padding: 48px 0;
+  }
+
+  .focus-copy h3 {
+    font-size: 38px;
+  }
+
+  .inspector-header {
+    padding: 15px;
+    font-size: 10px;
+  }
+
+  .inspector-body {
+    padding: 25px 18px 20px;
+  }
+
+  .inspector-row {
+    gap: 13px;
+    padding: 15px 0;
+  }
+
+  .inspector-row span,
+  .inspector-row strong {
+    font-size: 11px;
+  }
+
+  .inspector-footer {
+    padding: 13px 15px;
+    font-size: 10px;
+  }
+
+  .focus-code {
+    padding-left: 16px;
+  }
+
+  .focus-code pre {
+    font-size: 11px;
+  }
+
+  .timeline-step {
+    min-height: 105px;
+  }
 }
 
 /* CONTACT */

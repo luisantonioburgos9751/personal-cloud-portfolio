@@ -435,37 +435,165 @@
         </div>
       </section>
 
+ 
+<!-- TECHNICAL FOCUS -->
+<section class="focus section-padding" id="skills">
+  <div class="container">
 
-      <!-- TECHNICAL FOCUS -->
-      <section class="focus section-padding" id="skills">
-        <div class="container">
+    <header class="focus-heading">
+      <h2 class="display-title">Technical Focus.</h2>
+      <p class="focus-description">
+        Technologies and tools I use to build, secure
+        and maintain practical cloud projects.
+      </p>
+    </header>
 
-          <h2 class="display-title">Technical Focus.</h2>
+    <div class="focus-sections">
 
-          <div class="focus-grid">
-            <div>
-              <h3>Building With</h3>
-              <p>HTML, CSS, Git and GitHub</p>
+      <!-- CLOUD INFRASTRUCTURE -->
+      <article class="focus-feature">
+        <div class="focus-copy">
+          <h3>Cloud<br>Infrastructure</h3>
+
+          <p>
+            Static hosting with a protected origin,
+            secure delivery and infrastructure managed
+            as code.
+          </p>
+
+          <p class="focus-technologies">
+            Amazon S3 · CloudFront · OAC · Terraform
+          </p>
+        </div>
+
+        <div class="infrastructure-inspector">
+          <div class="inspector-header">
+            <span>Infrastructure / Configuration</span>
+            <span>Terraform</span>
+          </div>
+
+          <div class="inspector-body">
+            <p class="inspector-label">WEBSITE ORIGIN</p>
+            <h4>Private by design.</h4>
+
+            <div class="inspector-row">
+              <span>Public S3 access</span>
+              <strong>Blocked</strong>
             </div>
 
-            <div>
-              <h3>Currently Learning</h3>
-              <p>
-                AWS fundamentals, Amazon S3,
-                CloudFront and cloud security
-              </p>
+            <div class="inspector-row">
+              <span>Origin access</span>
+              <strong>CloudFront OAC</strong>
             </div>
 
+            <div class="inspector-row">
+              <span>Request signing</span>
+              <strong>SigV4 · Always</strong>
+            </div>
+
+            <div class="inspector-row">
+              <span>Viewer protocol</span>
+              <strong>Redirect to HTTPS</strong>
+            </div>
+          </div>
+
+          <div class="inspector-footer">
+            infrastructure/cloudfront.tf
+          </div>
+        </div>
+      </article>
+
+      <!-- SOFTWARE DEVELOPMENT -->
+      <article class="focus-feature focus-feature-reverse">
+        <div class="focus-copy">
+          <h3>Software<br>Development</h3>
+
+          <p>
+            Building interfaces and interactive behavior
+            with lightweight web technologies and
+            version control.
+          </p>
+
+          <p class="focus-technologies">
+            HTML · CSS · JavaScript · Git · GitHub
+          </p>
+        </div>
+
+        <div class="focus-code">
+          <div class="code-file">
+            personal-cloud-portfolio / app.js
+          </div>
+
+          <pre><code>const home = document.querySelector(
+  '#home-page'
+);
+
+const projects = document.querySelector(
+  '#projects-page'
+);
+
+const pages = {
+  home,
+  projects,
+  case: caseStudy
+};</code></pre>
+        </div>
+      </article>
+
+      <!-- DELIVERY & AUTOMATION -->
+      <article class="focus-feature">
+        <div class="focus-copy">
+          <h3>Delivery &amp;<br>Automation</h3>
+
+          <p>
+            Separating automated code checks from
+            controlled deployments to AWS.
+          </p>
+
+          <p class="focus-technologies">
+            GitHub Actions · PowerShell · AWS CLI
+          </p>
+        </div>
+
+        <div class="focus-timeline">
+          <div class="timeline-step">
+            <div class="timeline-marker"></div>
             <div>
-              <h3>Next Steps</h3>
+              <h4>Validate code</h4>
               <p>
-                Terraform, CI/CD and infrastructure automation
+                GitHub Actions checks HTML, CSS
+                and JavaScript syntax.
               </p>
             </div>
           </div>
 
+          <div class="timeline-step">
+            <div class="timeline-marker"></div>
+            <div>
+              <h4>Publish files</h4>
+              <p>
+                PowerShell and AWS CLI upload
+                website files to Amazon S3.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-marker"></div>
+            <div>
+              <h4>Refresh delivery</h4>
+              <p>
+                CloudFront cache invalidation
+                refreshes the published content.
+              </p>
+            </div>
+          </div>
         </div>
-      </section>
+      </article>
+
+    </div>
+  </div>
+</section>
 
       <!-- CONTACT -->
       <section class="contact section-padding" id="contact">
