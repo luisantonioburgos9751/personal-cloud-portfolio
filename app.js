@@ -141,18 +141,19 @@
       showStep(0);
     }
 
-    scrollTop();
-
     if (
       view === 'home' &&
       ['about', 'skills', 'contact', 'selected-work'].includes(routeName)
     ) {
+      // Go directly to the requested section without jumping to the top.
       requestAnimationFrame(() => {
         document.getElementById(routeName)?.scrollIntoView({
           behavior: reduceMotion ? 'auto' : 'smooth',
           block: 'start'
         });
       });
+    } else {
+      scrollTop();
     }
   }
 
@@ -199,8 +200,12 @@
 
   const art = document.querySelector('.hero-art');
   const inner = document.querySelector('.hero-art-inner');
+  const precisePointer = window.matchMedia(
+    '(hover: hover) and (pointer: fine)'
+  ).matches;
 
-  if (art && inner && !reduceMotion) {
+  // Do not transform the artwork while the user swipes on a touchscreen.
+  if (art && inner && !reduceMotion && precisePointer) {
     art.addEventListener('pointermove', event => {
       const rect = art.getBoundingClientRect();
 
@@ -263,8 +268,9 @@
         });
       },
       {
-        threshold: 0.12,
-        rootMargin: '0px 0px -10% 0px'
+        // Low threshold works for tall content on narrow mobile screens.
+        threshold: 0.01,
+        rootMargin: '0px 0px -5% 0px'
       }
     );
 
