@@ -1735,3 +1735,525 @@ html.has-reveal .reveal-item.is-visible {
     transition: none;
   }
 }
+
+/* MOBILE UX REFINEMENT — desktop layout is unchanged */
+
+@media (width <= 620px) {
+  /* Make the navigation understandable and large enough to tap. */
+  .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 12px;
+    min-height: 0;
+    padding-block: 10px 8px;
+  }
+
+  .site-name {
+    min-width: 0;
+    white-space: normal;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+
+  .header-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .nav-links {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    order: initial;
+    width: 100%;
+    padding-top: 7px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+  }
+
+  .nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border-radius: 5px;
+  }
+
+  .nav-links a[aria-current="page"] {
+    background: #242332;
+  }
+
+  /* Maintain the visual identity without a desktop-sized hero. */
+  .hero-copy {
+    padding: 43px 0 8px;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 9.6vw, 46px);
+    overflow-wrap: normal;
+  }
+
+  .hero-description {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .hero-actions {
+    gap: 14px 20px;
+    margin-top: 25px;
+  }
+
+  .hero-actions .button,
+  .hero-actions .subtle-link,
+  .contact .button {
+    min-height: 44px;
+  }
+
+  .subtle-link {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .hero-art {
+    min-height: 0;
+    padding: 0 0 20px;
+    cursor: default;
+    touch-action: pan-y pinch-zoom;
+  }
+
+  .hero-art-inner {
+    width: min(92%, 350px);
+  }
+
+  .section-padding {
+    padding-block: 62px 70px;
+  }
+
+  .display-title,
+  .projects-header .display-title,
+  .about .display-title {
+    font-size: clamp(35px, 9vw, 48px);
+  }
+
+  .section-intro {
+    margin-bottom: 33px;
+  }
+
+  .section-summary {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .about-title-col {
+    padding-bottom: 24px;
+  }
+
+  .about-line-art {
+    width: min(68%, 230px);
+    margin-top: 20px;
+  }
+
+  .about-copy p {
+    padding-block: 22px;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .about-copy .about-lead {
+    font-size: clamp(24px, 6.8vw, 29px);
+    line-height: 1.4;
+  }
+
+  .focus-heading {
+    margin-bottom: 32px;
+  }
+
+  .focus-feature,
+  .focus-feature-reverse {
+    gap: 22px;
+    padding-block: 38px;
+  }
+
+  .focus-copy h3 {
+    font-size: clamp(31px, 8.2vw, 39px);
+  }
+
+  .infrastructure-inspector,
+  .focus-code {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .focus-code {
+    overflow: hidden;
+  }
+
+  .focus-code pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .project-spotlight {
+    gap: 20px;
+  }
+
+  .spotlight-action {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .catalog-item {
+    gap: 12px;
+    padding-block: 27px;
+  }
+
+  .catalog-item h2 {
+    font-size: clamp(22px, 6.4vw, 28px);
+  }
+
+  .case-breadcrumb {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .case-copy {
+    padding-right: 0;
+  }
+
+  /* A vertical request path is readable on a narrow display. */
+  .arch-canvas {
+    padding: 24px 16px;
+  }
+
+  .arch-network {
+    flex-direction: column;
+    margin-top: 8px;
+  }
+
+  .arch-node {
+    width: min(100%, 290px);
+    min-height: 74px;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .arch-node svg {
+    flex-shrink: 0;
+    width: 27px;
+    height: 27px;
+  }
+
+  .arch-node strong {
+    font-size: 13px;
+  }
+
+  .arch-node small {
+    margin-top: 0;
+    font-size: 11px;
+  }
+
+  .arch-edge {
+    width: 2px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+
+  .arch-edge::after {
+    inset: auto auto 0 -3px;
+    transform: rotate(135deg);
+  }
+
+  .arch-edge.active::before {
+    top: 0;
+    left: -2px;
+    width: 6px;
+    height: 25%;
+    animation: packet-mobile 1.8s linear infinite;
+  }
+
+  @keyframes packet-mobile {
+    to {
+      top: 75%;
+    }
+  }
+
+  .arch-oac {
+    margin-top: 21px;
+  }
+
+  .arch-caption {
+    font-size: 11px;
+  }
+
+  .arch-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .arch-buttons {
+    display: grid;
+    grid-template-columns: 44px 44px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .arch-buttons button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 10px;
+    font-size: 15px;
+  }
+
+  .arch-buttons .arch-play {
+    min-width: 0;
+    font-size: 13px;
+  }
+
+  /* The progress indicators are real buttons: provide a touch target. */
+  .arch-progress {
+    gap: 7px;
+    margin-block: 8px 12px;
+  }
+
+  .arch-progress button,
+  .arch-progress button[aria-current="step"] {
+    position: relative;
+    height: 44px;
+    background: transparent;
+  }
+
+  .arch-progress button::before {
+    content: "";
+    position: absolute;
+    top: 19px;
+    right: 0;
+    left: 0;
+    height: 6px;
+    border-radius: 8px;
+    background: #4c4859;
+  }
+
+  .arch-progress button[aria-current="step"]::before {
+    background: #bca9e7;
+  }
+
+  #selected-work,
+  #about,
+  #skills,
+  #contact {
+    scroll-margin-top: 135px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (width <= 620px) {
+  .arch-edge.active::before {
+    animation: none;
+  }
+}
+
+/* TABLET AND FOLDABLES — tap targets and balanced spacing */
+
+@media (width >= 621px) and (width <= 900px) {
+  .section-padding {
+    padding-block: 76px 84px;
+  }
+
+  .header-inner {
+    min-height: 74px;
+  }
+
+  .nav-links a,
+  .header-contact {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .nav-links a {
+    padding-inline: 5px;
+  }
+
+  .header-contact {
+    padding: 10px 12px;
+  }
+
+  .hero-copy {
+    padding-top: 66px;
+  }
+
+  .hero-art {
+    cursor: default;
+    touch-action: pan-y pinch-zoom;
+  }
+
+  .arch-buttons button {
+    min-height: 44px;
+  }
+}
+
+/* Touch and hybrid devices: do not compete with native page scrolling. */
+
+@media (hover: none) and (pointer: coarse) {
+  .hero-art {
+    cursor: default;
+    touch-action: pan-y pinch-zoom;
+  }
+
+  /* Long reveal transitions can make content look absent during touch scroll. */
+  html.has-reveal .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .arch-buttons button {
+    min-height: 44px;
+  }
+}
+
+/* Prevent accidental narrow-screen overflows from long technical strings. */
+
+@media (width <= 620px) {
+  .site-name,
+  .inspector-header,
+  .inspector-footer,
+  .spotlight-technologies,
+  .catalog-item p {
+    overflow-wrap: anywhere;
+  }
+
+  .focus-copy,
+  .focus-feature > *,
+  .project-spotlight > *,
+  .catalog-item > * {
+    min-width: 0;
+  }
+}
+
+
+/* RESPONSIVE NAVIGATION */
+
+.brand-mobile,
+.cv-mobile {
+  display: none;
+}
+
+/* Mobile navigation */
+@media (width <= 620px) {
+  .header-inner {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-height: 64px;
+    padding-block: 8px;
+  }
+
+  .brand-desktop,
+  .cv-desktop {
+    display: none;
+  }
+
+  .brand-mobile,
+  .cv-mobile {
+    display: inline;
+  }
+
+  .site-name {
+    flex: 0 0 auto;
+    min-width: 0;
+    white-space: nowrap;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -.06em;
+    line-height: 1;
+  }
+
+  .nav-links {
+    order: 0;
+    display: flex;
+    flex: 0 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: auto;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    font-size: 13px;
+  }
+
+  .nav-links a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding-inline: 8px;
+    border-radius: 0;
+    background: transparent;
+    white-space: nowrap;
+  }
+
+  .nav-links a[aria-current="page"] {
+    color: var(--text);
+    background: transparent;
+    font-weight: 600;
+  }
+
+  .nav-links a[aria-current="page"]::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    bottom: -7px;
+    left: 8px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .header-contact {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 9px 12px;
+    border: 1px solid #51485f;
+    border-radius: 7px;
+    background: #211e2d;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+}
+
+/* Extra-small phones */
+@media (width <= 350px) {
+  .header-inner {
+    gap: 4px;
+  }
+
+  .nav-links {
+    gap: 0;
+  }
+
+  .nav-links a {
+    padding-inline: 5px;
+    font-size: 12px;
+  }
+
+  .header-contact {
+    padding-inline: 10px;
+  }
+}

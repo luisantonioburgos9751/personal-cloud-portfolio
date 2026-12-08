@@ -53,7 +53,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 aws s3 cp $cvPath "s3://$webBucket/assets/Luis_Antonio_Burgos_Rojas_CV.pdf" `
-    --content-type "application/pdf"
+    --content-type "application/pdf" `
     --content-disposition 'attachment; filename="Luis_Antonio_Burgos_Rojas_CV.pdf"' `
     --profile $awsProfile
 
