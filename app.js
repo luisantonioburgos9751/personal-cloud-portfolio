@@ -203,7 +203,26 @@
   const precisePointer = window.matchMedia(
     '(hover: hover) and (pointer: fine)'
   ).matches;
+  // Activate 3D interaction only with a precise pointer (mouse).
+  if (art && inner && !reduceMotion && precisePointer) {
+    art.addEventListener('pointermove', event => {
+      const rect = art.getBoundingClientRect();
 
+      const yaw =
+        ((event.clientX - rect.left) / rect.width - 0.5) * 8;
+
+      const pitch =
+        -((event.clientY - rect.top) / rect.height - 0.5) * 6;
+
+      inner.style.setProperty('--ry', `${yaw.toFixed(2)}deg`);
+      inner.style.setProperty('--rx', `${pitch.toFixed(2)}deg`);
+    });
+
+    art.addEventListener('pointerleave', () => {
+      inner.style.setProperty('--ry', '0deg');
+      inner.style.setProperty('--rx', '0deg');
+    });
+  }
   // Do not transform the artwork while the user swipes on a touchscreen.
   if (art && inner && !reduceMotion && precisePointer) {
     art.addEventListener('pointermove', event => {
