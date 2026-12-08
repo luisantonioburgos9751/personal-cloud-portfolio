@@ -2107,11 +2107,17 @@ html.has-reveal .reveal-item.is-visible {
     touch-action: pan-y pinch-zoom;
   }
 
-  /* Long reveal transitions can make content look absent during touch scroll. */
-  html.has-reveal .reveal-item {
-    opacity: 1;
-    transform: none;
-    transition: none;
+/* Touch devices */
+
+  @media (hover: none) and (pointer: coarse) {
+    .hero-art {
+      cursor: default;
+      touch-action: pan-y pinch-zoom;
+    }
+
+    .arch-buttons button {
+      min-height: 44px;
+    }
   }
 
   .arch-buttons button {
